@@ -1,2 +1,2 @@
-#Welcome to the Space Engineers Data wiki!
+## Welcome to the Space Engineers Data wiki!
 ###### It is currently empty
